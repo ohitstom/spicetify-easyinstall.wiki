@@ -1,4 +1,4 @@
-Before reading this guide, make sure to download the latest release from https://github.com/OhItsTom/spicetify-easyinstall/releases.
+Before reading this, make sure to download the latest release from https://github.com/OhItsTom/spicetify-easyinstall/releases.
 
 Once you have downloaded and unzipped the release, you should see a lot of files you may not understand. Do not be overwhelmed. All you are looking for is the spicetify-easyinstall.exe, its icon should make it stand out. The rest of the files are for those who prefer to use source and are dependencies for the .exe so do not remove the exe from this folder.
 
