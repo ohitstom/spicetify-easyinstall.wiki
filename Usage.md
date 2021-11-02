@@ -5,8 +5,8 @@
 
 #### Known Problems
 - "FormatMessageW: The parameter is incorrect.", or any LoadLibrary Errors. -- https://www.microsoft.com/en-us/download/confirmation.aspx?id=48145.
-- Unable to run the exe. -- Disable your active antivirus temporarily and try again.
-- Unable to press install upon previous crashes or errored runtime. -- Simply restart the gui or your windows process.
+- Unable to run the exe.                                                    -- Disable your active antivirus temporarily and try again.
+- Unable to press install upon previous crashes or errored runtime.         -- Simply restart the gui or your windows process.
 
 #### What Not To Do
 - Do not remove the dependencies or exe out of the extracted folder, the code needs these to function.
