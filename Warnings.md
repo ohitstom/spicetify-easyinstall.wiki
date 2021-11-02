@@ -1,4 +1,4 @@
-# Some Warnings:
+## Some Warnings:
 * I am not liable for anything that happens to your computers files. Read the source code and make sure you are aware of what it does and changes.</li>
 
 * Do not spam the issues page with spicetify specific issues. Only submit issues that stem from my installer.</li>
