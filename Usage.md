@@ -5,7 +5,9 @@
 
 #### Known Problems
 - "FormatMessageW: The parameter is incorrect.", or any LoadLibrary Errors. -- https://www.microsoft.com/en-us/download/confirmation.aspx?id=48145.
+
 - Unable to press install upon previous crashes or errored runtime.         -- Simply restart the gui or your windows process.
+
 - Unable to run the exe.                                                    -- Disable your active antivirus temporarily and try again.
 
 #### What Not To Do
