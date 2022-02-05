@@ -13,4 +13,4 @@
 #### What Not To Do
 - Do not remove the dependencies or exe out of the extracted folder, the code needs these to function.
 - Do not tamper with the code and then send an issue request concerning the modified code.
-- Do not allow your antivirus to tamper with the files, it is source, and it is safe. But these programs arent smart enough to realis this.
+- Do not allow your antivirus to tamper with the files, it is source, and it is safe. But these AVS arent smart enough to realise this.
